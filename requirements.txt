@@ -72,7 +72,7 @@ litellm==1.77.1
 llguidance==0.7.30
 llvmlite==0.44.0
 lm-format-enforcer==0.10.12
-lxml==6.0.1
+lxml==6.1.0
 markdown-it-py==4.0.0
 MarkupSafe==3.0.2
 mdurl==0.1.2
